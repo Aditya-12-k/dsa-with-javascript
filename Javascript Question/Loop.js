@@ -77,3 +77,31 @@
 
 
 // strong number
+const prompt = require("prompt-sync")();
+let lastdigit = 0;
+let n = Number(prompt("Enter number"));
+let temp = n;
+let fact = 1;
+let sum = 0;
+while(n>0){
+    lastdigit = n%10;
+    n = Math.floor(n/10);
+    for(let i=lastdigit; i>0; i--){
+    fact = fact * i;
+    
+    }
+    
+    sum += fact;
+    fact =1;
+
+
+
+
+}
+    if(sum===temp){
+        console.log("Strong Number");
+        console.log(sum,temp);
+    }else{
+        console.log("Strong Number nhi hai")
+    }
+    
