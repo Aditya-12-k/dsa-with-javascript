@@ -56,3 +56,24 @@
 // }
 // console.log(sum);
 
+
+
+// // Perfect number
+// const prompt = require("prompt-sync")();
+// let number = Number(prompt("enter number"));
+// let sum = 0;
+// for(let i=1; i<number; i++){
+//     if(number%i===0){
+//         sum = sum + i;
+//     }
+// }
+// if(sum===number){
+//     console.log("Perfect number")
+// }else{
+//     console.log("not a perfect number");
+// }
+
+
+
+
+// strong number
