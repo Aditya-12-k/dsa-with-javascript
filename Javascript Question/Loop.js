@@ -77,31 +77,57 @@
 
 
 // strong number
-const prompt = require("prompt-sync")();
-let lastdigit = 0;
-let n = Number(prompt("Enter number"));
-let temp = n;
-let fact = 1;
-let sum = 0;
-while(n>0){
-    lastdigit = n%10;
-    n = Math.floor(n/10);
-    for(let i=lastdigit; i>0; i--){
-    fact = fact * i;
+// const prompt = require("prompt-sync")();
+// let lastdigit = 0;
+// let n = Number(prompt("Enter number"));
+// let temp = n;
+// let fact = 1;
+// let sum = 0;
+// while(n>0){
+//     lastdigit = n%10;
+//     n = Math.floor(n/10);
+//     for(let i=lastdigit; i>0; i--){
+//     fact = fact * i;
     
-    }
+//     }
     
-    sum += fact;
-    fact =1;
+//     sum += fact;
+//     fact =1;
 
 
 
 
-}
-    if(sum===temp){
-        console.log("Strong Number");
-        console.log(sum,temp);
-    }else{
-        console.log("Strong Number nhi hai")
-    }
+// }
+//     if(sum===temp){
+//         console.log("Strong Number");
+//         console.log(sum,temp);
+//     }else{
+//         console.log("Strong Number nhi hai")
+//     }
     
+
+
+// //Automorphic number
+// const prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a number"));
+// let temp  = n;
+// let square = Math.pow(n,2)
+// let count = 0;
+// let tempSquare = square;
+// while(n>0){
+//     let lastDigit = n % 10;
+//     n = Math.floor(n /10);
+//     count++;
+// }
+// let divisor = 10 ** count;
+// let automorphic = tempSquare % divisor;
+// if(automorphic === temp){
+//     console.log("Automorphic number");
+//     console.log(automorphic)
+// };
+
+
+
+
+//Neon number
+
