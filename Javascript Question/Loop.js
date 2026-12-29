@@ -129,5 +129,28 @@
 
 
 
-//Neon number
+// //Neon number
+// const prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter number"));
+// let orignalNumber = n;
+// let sqaure = Math.pow(n,2);
+// let sum = 0;
+// while(sqaure>0){
+//     let digit = (sqaure%10);
+//     sqaure = Math.floor(sqaure/10);
+//     sum = sum + digit;
+// }
+// if(sum===orignalNumber){
+//     console.log("Neon Number")
+    
+// }else{
+//     console.log("Neon number nhi hai");
+    
+// }
 
+
+
+
+//spy number
+const prompt = require("prompt-sync")();
+let 
