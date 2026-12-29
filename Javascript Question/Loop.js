@@ -151,22 +151,44 @@
 
 
 
-//spy number
+// //spy number
+// const prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter number"));
+// let orignalnumber = n;
+// let sum = 0;
+// let mul = 1;
+// while(n>0){
+//     let lastDigit = n%10;
+//     n = Math.floor(n/10);
+//     sum = sum + lastDigit;
+//     mul = mul * lastDigit;
+// }
+// if(mul === sum){
+
+//     console.log("spy number");
+//     console.log(sum);
+//     console.log(mul);
+
+// }else{
+//     console.log("Not a spy number");
+// }
+
+
+
+
+// harshad Number
 const prompt = require("prompt-sync")();
 let n = Number(prompt("Enter number"));
-let orignalnumber = n;
+let orignal = n;
 let sum = 0;
-let mul = 1;
 while(n>0){
-    let lastDigit = n%10;
+    let digit = n%10;
     n = Math.floor(n/10);
-    sum = sum + lastDigit;
-    mul = mul * lastDigit;
+    sum = sum + digit;
 }
-if(mul === sum){
-
-    console.log("spy number");
-
+if(orignal%sum==0){
+    console.log("harshad Number");
+    console.log(sum,orignal);
 }else{
-    console.log("Not a spy number");
+    console.log("Not harshad number")
 }
