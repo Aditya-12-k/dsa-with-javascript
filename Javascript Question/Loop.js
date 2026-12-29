@@ -153,4 +153,20 @@
 
 //spy number
 const prompt = require("prompt-sync")();
-let 
+let n = Number(prompt("Enter number"));
+let orignalnumber = n;
+let sum = 0;
+let mul = 1;
+while(n>0){
+    let lastDigit = n%10;
+    n = Math.floor(n/10);
+    sum = sum + lastDigit;
+    mul = mul * lastDigit;
+}
+if(mul === sum){
+
+    console.log("spy number");
+
+}else{
+    console.log("Not a spy number");
+}
