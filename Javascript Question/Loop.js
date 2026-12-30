@@ -323,3 +323,23 @@
 //         console.log("Consonant")
 //     }
 // }
+
+
+
+
+
+// //guess game
+// const prompt = require("prompt-sync")();
+// let secretNumber = 7;
+// let guess;
+// while(guess !== secretNumber){
+// guess = Number(prompt("Guess the number"));
+// if(guess === secretNumber){
+//     console.log("You win");
+// }else{
+//     console.log("Try again");
+// }
+// }
+
+
+
