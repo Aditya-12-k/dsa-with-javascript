@@ -204,4 +204,53 @@
     
 // } while(n==1);
 
+// const prompt = require("prompt-sync")();
+// let a,b;
+// let result;
+// let operation;
+// do{
+//      operation = prompt("Enter operation (+, -, *, /, Exit):");
+//     switch (operation){
+//         case "+":{
+        
+//         a = Number(prompt("enter first number"));
+//         b = Number(prompt("enter second Number"));
+//         result = a+b;
+//         console.log(`the opration performed + and the result is :${result}`)
+//         }
+//         break;
+       
+//         case "-":{
 
+//         a = Number(prompt("enter first number"));
+//         b = Number(prompt("enter second Number"));
+//         result = a-b;
+//         console.log(`the opration performed - and the result is :${result}`)
+//         }break;
+
+//         case "*":{
+        
+//         a = Number(prompt("enter first number"));
+//         b = Number(prompt("enter second Number"));
+//         result = a*b;
+//         console.log(`the opration performed * and the result is :${result}`)
+//         }
+//         break;
+//         case "/":{
+           
+//         a = Number(prompt("enter first number"));
+//         b = Number(prompt("enter second Number"));
+//         result = a/b;
+//         console.log(`the opration performed / and the result is :${result}`)
+//         }
+//         break;
+//         case "Exit":{
+//             break;
+//         }
+//         default:{
+//             console.log("Invalid operation");
+//         }
+//     }
+
+
+// }while(operation != "Exit");
