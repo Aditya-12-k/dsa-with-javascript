@@ -254,3 +254,72 @@
 
 
 // }while(operation != "Exit");
+
+
+
+// proint weekly using switch
+// const prompt = require("prompt-sync")();
+// let n = Number(prompt("enter a number"));
+// switch(n){
+//     case 1:{
+//         console.log("Monday")
+//         break;
+//     }
+//     case 2:{
+//         console.log("Tuesday")
+//         break;
+//     }
+//     case 3:{
+//         console.log("Wednesday")
+//         break;
+//     }
+//     case 4:{
+//         console.log("Thursday")
+//         break;
+//     }
+//     case 5:{
+//         console.log("Friday")
+//         break;
+//     }
+//     case 6:{
+//         console.log("Saturday")
+//         break;
+//     }
+//     case 7:{
+//         console.log("Sunday")
+//         break;
+//     }
+//     default:{
+//         console.log("invalid days")
+//     }
+// }
+
+
+
+// const prompt = require("prompt-sync")();
+// let alphabet = prompt("enter a alphabet");
+// switch(alphabet){
+//     case "a":{
+//         console.log("Vowel");
+//         break;
+//     }
+//      case "e":{
+//         console.log("Vowel");
+//         break;
+//     }
+//      case "i":{
+//         console.log("Vowel");
+//         break;
+//     }
+//      case "o":{
+//         console.log("Vowel");
+//         break;
+//     }
+//      case "u":{
+//         console.log("Vowel");
+//         break;
+//     }
+//     default:{
+//         console.log("Consonant")
+//     }
+// }
