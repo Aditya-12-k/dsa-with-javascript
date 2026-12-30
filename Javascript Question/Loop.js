@@ -176,19 +176,32 @@
 
 
 
-// harshad Number
-const prompt = require("prompt-sync")();
-let n = Number(prompt("Enter number"));
-let orignal = n;
-let sum = 0;
-while(n>0){
-    let digit = n%10;
-    n = Math.floor(n/10);
-    sum = sum + digit;
-}
-if(orignal%sum==0){
-    console.log("harshad Number");
-    console.log(sum,orignal);
-}else{
-    console.log("Not harshad number")
-}
+// // harshad Number
+// const prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter number"));
+// let orignal = n;
+// let sum = 0;
+// while(n>0){
+//     let digit = n%10;
+//     n = Math.floor(n/10);
+//     sum = sum + digit;
+// }
+// if(orignal%sum==0){
+//     console.log("harshad Number");
+//     console.log(sum,orignal);
+// }else{
+//     console.log("Not harshad number")
+// }
+
+
+// const prompt = require("prompt-sync")();
+// let n;
+// do{ 
+//  n = Number(prompt("enter number"));  
+// if(n==1){
+//         console.log("Hello");
+// }
+    
+// } while(n==1);
+
+
