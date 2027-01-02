@@ -121,3 +121,32 @@
 // for(let i=0; i<rev.length; i++){
 //     console.log(`the reverse array is ${rev[i]}`);
 // }
+
+
+
+
+// //array rotate by 1 position
+// const prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter element size"));
+// let arr = [];
+// let temp;
+// for(let i=0; i<n; i++){
+//     let inputArray = Number(prompt("Enter array element"));
+//     arr.push(inputArray);
+
+// }
+// temp = arr[0];
+// for(let i=0; i<arr.length-1; i++){
+
+//     arr[i] = arr[i+1];
+// }
+//     arr[arr.length-1] = temp
+
+// for(let i=0; i<arr.length; i++){
+//     console.log("rotated by 1 position")
+//     console.log(arr[i]);
+// }
+
+
+
+//array rotate
