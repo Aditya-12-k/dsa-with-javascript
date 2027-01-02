@@ -100,3 +100,24 @@
 //     console.log("Array is not sorted")
 // }
 
+
+
+// Array reverse karo with the help of extra array
+// const prompt = require("prompt-sync")();
+// let arr = [];
+// let rev = [];
+// let n = Number(prompt("enter size of array"));
+// for(let i=0; i<n;i++){
+//     let inputArray = Number(prompt("enter array element"));
+//     arr.push(inputArray);
+// }
+
+// for(let i=arr.length-1; i>=0; i--){
+//     rev.push(arr[i]);
+// }
+// for(let i=0; i<arr.length; i++){
+//     console.log(arr[i]);
+// }
+// for(let i=0; i<rev.length; i++){
+//     console.log(`the reverse array is ${rev[i]}`);
+// }
