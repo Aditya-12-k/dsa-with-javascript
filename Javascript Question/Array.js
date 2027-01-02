@@ -149,4 +149,24 @@
 
 
 
-//array rotate
+//array rotate by k poisition
+// const prompt = require("prompt-sync")();
+// let n = Number(prompt("enter size of element"));
+// let arr = [];
+// for(let i=0;i<n;i++){
+//     let inputArray = Number(prompt("enter element of array:"));
+//     arr.push(inputArray);
+// }
+// let k = Number(prompt("enter k "));
+// let temp;
+//  k = (k%arr.length);
+// for(let i=0; i<k; i++){
+//     temp = arr[0];
+//     for(let i=0; i<arr.length-1; i++){
+//         arr[i] = arr[i+1];
+//     }
+//     arr[arr.length-1] = temp;
+// }
+// for(let i=0; i<arr.length;i++){
+//     console.log(`the rotation taken for the k:${k} and the element is :${arr[i]}`);
+// }
